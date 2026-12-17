@@ -1,0 +1,58 @@
+body {
+    background-color: gray;
+}
+
+h1 {
+    background-color: white;
+    border: 5px solid gold;
+    text-align: center;
+}
+
+.Bayrak {
+    width: 250px;
+    height: 150px;
+}
+
+.land {
+    background-color: white;
+    border: 5px solid gold;
+    text-align: center;
+    width: 400px;
+    flex-wrap: wrap;
+    display: inline-block;
+    padding: 20px;
+    vertical-align: top;
+    margin: 10px;
+
+}
+
+.hobby {
+    background-color: white;
+    border: 5px solid gold;
+    text-align: center;
+    width: 400px;
+    flex-wrap: wrap;
+    display: inline-block;
+    padding: 20px;
+    vertical-align: top;
+    margin: 10px;
+}
+
+.hobby_image {
+    width: 100px;
+    height: 70px;
+}
+.list{list-style-type: decimal;}
+
+.food{    background-color: white;
+    border: 5px solid gold;
+    text-align: center;
+    width: 400px;
+    flex-wrap: wrap;
+    display: inline-block;
+    padding: 20px;
+    vertical-align: top;
+    margin: 10px;}
+
+.food_image{    width: 100px;
+    height: 70px;}
